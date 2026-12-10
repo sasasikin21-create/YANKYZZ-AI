@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="790" viewBox="0 0 1280 790">
+<rect width="1280" height="790" rx="20" fill="#eae8e2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="55" y="46" font-size="16" letter-spacing="2" fill="#69675f">02 / PRODUCT CONCEPT</text>
+<rect x="50" y="77" width="1180" height="650" rx="15" fill="#fff" stroke="#cfcdc6"/>
+<path d="M65 77H1215Q1230 77 1230 92V119H50V92Q50 77 65 77Z" fill="#f9f8f6"/>
+<path d="M50 119H1230" stroke="#e1dfd8"/>
+<text x="71" y="104" fill="#383735" font-size="15" font-weight="600">YANKYZZ AI</text>
+<g stroke="#777" stroke-width="1.3"><path d="M1140 99h10M1168 94h10v10h-10zM1196 94l10 10m0-10-10 10"/></g>
+<path d="M50 119H289V727H65Q50 727 50 712Z" fill="#f7f6f3"/>
+<path d="M289 119V727" stroke="#e1dfd8"/>
+<g fill="#343332" font-size="17"><text x="77" y="161">＋  Новый чат</text><text x="77" y="208">Чаты</text><text x="77" y="246">Проекты</text><text x="77" y="284">Файлы</text><text x="77" y="322">Настройки</text></g>
+<path d="M76 350H263" stroke="#dedbd2"/>
+<text x="77" y="383" font-size="13" fill="#89867d">НЕДАВНИЕ</text><text x="77" y="419" font-size="15" fill="#45433f">Разработка проекта</text><text x="77" y="449" font-size="15" fill="#45433f">Идеи для сайта</text>
+<circle cx="86" cy="686" r="12" fill="#dedbd2"/><text x="108" y="691" font-size="15" fill="#45433f">Профиль</text>
+<g fill="#242424"><path d="M737 245L759 273 781 245M759 273V300" fill="none" stroke="#242424" stroke-width="8" stroke-linecap="round"/><ellipse cx="759" cy="272" rx="55" ry="18" transform="rotate(-32 759 272)" fill="none" stroke="#8c8a83" stroke-width="1.3"/>
+<text x="759" y="354" text-anchor="middle" font-size="39" font-weight="600" letter-spacing="-1.5">Чем займёмся сегодня?</text>
+<text x="759" y="389" text-anchor="middle" font-size="18" fill="#77736a">Общайтесь, создавайте и работайте с проектами.</text></g>
+<rect x="412" y="435" width="694" height="113" rx="22" fill="#fff" stroke="#d7d4cb" stroke-width="1.3"/>
+<text x="438" y="471" font-size="18" fill="#8c8981">Спросите что-нибудь...</text>
+<text x="438" y="524" font-size="22" fill="#494743">＋</text>
+<circle cx="1067" cy="510" r="20" fill="#292827"/><path d="M1067 519V501m-7 7 7-7 7 7" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round"/>
+<g font-size="15" fill="#6a675f"><text x="447" y="587">Разобраться в коде</text><text x="669" y="587">Создать проект</text><text x="870" y="587">Найти файл</text></g>
+<text x="759" y="702" text-anchor="middle" font-size="13" fill="#908c83">Локальная модель · Windows</text>
+<text x="55" y="765" font-size="16" fill="#69675f">Interface concept — not a screenshot of the current build.</text>
+</g></svg>
