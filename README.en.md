@@ -2,7 +2,7 @@
 
 [Русский](README.md) · English · [Releases](https://github.com/sasasikin21-create/YANKYZZ-AI/releases) · [Roadmap](ROADMAP.md)
 
-# A local assistant that goes beyond chat.
+# YANKYZZ AI — Local AI assistant for Windows
 
 YANKYZZ AI is a Windows desktop project for natural conversation, software development, and authorized computer actions. Our goal is to connect a local language model with useful tools, memory, and coordinated agents.
 
