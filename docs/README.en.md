@@ -1,4 +1,4 @@
-<p align="center"><img src="../assets/hero.svg" alt="YANKYZZ AI — Intelligence, made personal." width="100%"></p>
+<p align="center"><img src="../assets/hero-animated.svg" alt="YANKYZZ AI — Intelligence, made personal." width="100%"></p>
 
 [Русский](../README.md) · English · [Releases](https://github.com/sasasikin21-create/YANKYZZ-AI/releases) · [Roadmap](ROADMAP.md)
 
