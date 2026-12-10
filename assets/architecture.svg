@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620">
+<rect width="1280" height="620" rx="20" fill="#f3f1eb"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#242424">
+<text x="58" y="58" font-size="16" letter-spacing="2" fill="#69675f">01 / ARCHITECTURE CONCEPT</text>
+<text x="58" y="113" font-size="43" font-weight="600" letter-spacing="-1.8">One assistant. Many capabilities.</text>
+<g stroke="#c6c3b9" stroke-width="1.5" fill="none">
+<path d="M296 319H372M692 319H770M770 207V431M770 207H833M770 319H833M770 431H833"/>
+<path d="M690 325V483H532V415" stroke-dasharray="5 6"/>
+</g>
+<rect x="58" y="260" width="238" height="118" rx="16" fill="#fff" stroke="#d8d5cc"/>
+<text x="80" y="303" font-size="15" fill="#77736a">REQUEST</text><text x="80" y="336" font-size="23" font-weight="600">Your intention</text>
+<rect x="372" y="222" width="320" height="193" rx="18" fill="#252524"/>
+<text x="399" y="260" font-size="15" fill="#c7c3b7" letter-spacing="1.5">YANKYZZ CORE</text>
+<text x="399" y="303" font-size="28" fill="#fff" font-weight="600">Understand.</text>
+<text x="399" y="337" font-size="28" fill="#fff" font-weight="600">Plan. Act.</text>
+<text x="399" y="379" font-size="16" fill="#c7c3b7">Local model + context + memory</text>
+<g fill="#fff" stroke="#d8d5cc"><rect x="833" y="165" width="389" height="84" rx="13"/><rect x="833" y="277" width="389" height="84" rx="13"/><rect x="833" y="389" width="389" height="84" rx="13"/></g>
+<g font-size="22" font-weight="600"><text x="855" y="198">Specialist agents</text><text x="855" y="310">Tools &amp; skills</text><text x="855" y="422">Verification</text></g>
+<g font-size="16" fill="#77736a"><text x="855" y="224">Delegate and coordinate</text><text x="855" y="336">Files, code and Windows actions</text><text x="855" y="448">Check results and recover</text><text x="549" y="509">Feedback loop</text></g>
+<g fill="#8d8a80"><circle cx="296" cy="319" r="4"/><circle cx="770" cy="207" r="4"/><circle cx="770" cy="319" r="4"/><circle cx="770" cy="431" r="4"/></g>
+<path d="M58 552H1222" stroke="#d1cec4"/>
+<text x="58" y="584" font-size="16" fill="#69675f">Proposed 6.3 architecture — not a runtime trace.</text>
+</g></svg>
