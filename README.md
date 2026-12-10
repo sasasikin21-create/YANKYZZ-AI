@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="README.en.md">English</a> &nbsp;·&nbsp;
+  <a href="docs/README.en.md">English</a> &nbsp;·&nbsp;
   <a href="https://github.com/sasasikin21-create/YANKYZZ-AI/releases">Releases</a> &nbsp;·&nbsp;
-  <a href="ROADMAP.md">Roadmap</a> &nbsp;·&nbsp;
-  <a href="CHANGELOG.md">Development</a>
+  <a href="docs/ROADMAP.md">Roadmap</a> &nbsp;·&nbsp;
+  <a href="docs/CHANGELOG.md">Development</a>
 </p>
 
 # YANKYZZ AI — локальный ИИ-помощник для Windows
@@ -52,7 +52,7 @@
 | 6.4 · Advanced Intelligence | Предварительный план |
 | 7.0 · JARVIS EDITION | Концепция |
 
-[Полная дорожная карта →](ROADMAP.md)
+[Полная дорожная карта →](docs/ROADMAP.md)
 
 ## Частые вопросы
 
