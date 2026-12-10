@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="YANKYZZ AI — Intelligence, made personal.">
+  <img src="assets/hero-animated.svg" width="100%" alt="YANKYZZ AI — Intelligence, made personal.">
 </p>
 
 <p align="center">
