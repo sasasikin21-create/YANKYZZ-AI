@@ -6,7 +6,7 @@
 
 YANKYZZ AI is a Windows desktop project for natural conversation, software development, and authorized computer actions. Our goal is to connect a local language model with useful tools, memory, and coordinated agents.
 
-**Version 6.3 is in development.** Public release date has not been announced.
+**Version 6.3 is in release preparation.** Public release date has not been announced.
 
 ![Product interface concept](../assets/interface-concept.svg)
 
@@ -23,7 +23,11 @@ YANKYZZ AI is a Windows desktop project for natural conversation, software devel
 
 ## Release
 
-Reported development milestones include a real Qwen3.5-9B CPU dialogue on Linux, file search through a model-selected tool, engine recovery, and a preliminary offline installer. Windows acceptance and full functionality testing are still pending.
+**Install. Open. Start using it.** Version 6.3 aims to handle model discovery, hardware configuration and engine startup automatically, with an in-app model download option.
+
+The December 11 development report, before integration of the redesigned interface, records **1058 passed tests, 16 skipped and 1 expected failure**. A real Qwen model on Linux was automatically discovered in Downloads and answered a message sent during initialization. The installer was built and checked by extraction. The new minimalist interface and settings are being integrated.
+
+Final acceptance of the redesigned build, Windows 11 installation, Vulkan and complex agent workflows remain unverified. These reported test results are not a benchmark of final release performance.
 
 The images illustrate intended product direction; they are not screenshots of a verified release.
 
