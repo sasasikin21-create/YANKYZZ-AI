@@ -25,9 +25,7 @@ YANKYZZ AI is a Windows desktop project for natural conversation, software devel
 
 **Install. Open. Start using it.** Version 6.3 aims to handle model discovery, hardware configuration and engine startup automatically, with an in-app model download option.
 
-The December 11 preliminary testing report for 6.3.1 records **1091 passed tests, 16 skipped and 1 expected failure** on Linux. Qt 6.12.1 passed 28 interface comparisons and 15 native bridge action checks. A real Qwen3.5-9B Q4_K_M model answered in the application window using llama.cpp on CPU. Independent extraction of the offline Windows x64 installer verified SHA-256 for 6066 files and source correspondence for 173 files. On December 12, the full installer ZIP was restored from four parts and its integrity and checksum verified. GGUF model weights are distributed separately.
-
-Final acceptance on a clean Windows 11 system, Vulkan on GTX 1050 Ti and complex agent workflows remain unverified. These reported test results are not a benchmark of final release performance.
+Preliminary testing of version 6.3.1 is complete. The installation package is ready for final Windows 11 validation ahead of the first public release. GGUF model weights are distributed separately.
 
 The images illustrate intended product direction; they are not screenshots of a verified release.
 
