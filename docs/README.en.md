@@ -1,34 +1,41 @@
-<p align="center"><img src="../assets/hero-animated.svg" alt="YANKYZZ AI — Intelligence, made personal." width="100%"></p>
+<p align="center"><img src="../assets/hero-animated.svg" width="100%" alt="YANKYZZ AI — Personal AI for your computer"></p>
 
-[Русский](../README.md) · English · [Releases](https://github.com/sasasikin21-create/YANKYZZ-AI/releases) · [Roadmap](ROADMAP.md)
+<p align="center"><a href="../README.md">Русский</a> · <a href="https://github.com/sasasikin21-create/YANKYZZ-AI/releases">Downloads</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="https://github.com/sasasikin21-create/YANKYZZ-AI/issues">Feedback</a></p>
 
-# YANKYZZ AI — Local AI assistant for Windows
+# YANKYZZ AI
 
-YANKYZZ AI is a Windows desktop project for natural conversation, software development, and authorized computer actions. Our goal is to connect a local language model with useful tools, memory, and coordinated agents.
+A personal AI assistant for Windows. Conversation, software development and file operations in one desktop application. The language model runs on your computer, with tools designed to work with your projects.
 
-**Version 6.3.1 has passed preliminary testing.** The first public release is approaching; no release date has been announced.
+**Version 6.3.1 · Coming soon**
 
-![Product interface concept](../assets/interface-concept.svg)
+## Features
 
-## What we are building
+<img src="../assets/workflow.svg" width="100%" alt="Chat, code and computer tools">
 
-- Natural conversation, contextual understanding, and task continuity.
-- Project-aware coding, file editing, testing, and verification.
-- Authorized local file search and application launching.
-- Specialist agents and configurable reusable skills.
-- Local inference via llama.cpp and compatible GGUF models.
-- Offline installation when a compatible model is already available.
+| | |
+| --- | --- |
+| **Chat** | Natural conversation, history and context. |
+| **Coding** | Project exploration, code editing, tests and file preparation. |
+| **Computer tools** | Find documents, work with files and launch apps with user permission. |
+| **Skills** | Configurable tools for recurring tasks. |
+| **Agents** | Task decomposition and coordination of individual steps. |
 
-![Architecture concept](../assets/architecture.svg)
+## Local architecture
 
-## Release
+<img src="../assets/architecture.svg" width="100%" alt="Local model, memory, tools and agents">
 
-**Install. Open. Start using it.** Version 6.3 aims to handle model discovery, hardware configuration and engine startup automatically, with an in-app model download option.
+YANKYZZ AI combines a local language model with memory, tools and an agent system. Local inference does not require a cloud API. Network-enabled features use the internet when needed.
 
-Preliminary testing of version 6.3.1 is complete. The installation package is ready for final Windows 11 validation ahead of the first public release. GGUF model weights are distributed separately.
+## Installation
 
-The images illustrate intended product direction; they are not screenshots of a verified release.
+The first public release targets Windows 11 x64. The installer will be available in [Releases](https://github.com/sasasikin21-create/YANKYZZ-AI/releases).
 
-Follow [Releases](https://github.com/sasasikin21-create/YANKYZZ-AI/releases) for distribution. Application source code is not public at this stage.
+A compatible GGUF model is required. Memory and VRAM requirements depend on the selected model. Recommended configurations will be published with the release.
 
-**YANKYZZ STUDIO**
+## Technology
+
+YANKYZZ AI is a desktop application and tool system from YANKYZZ STUDIO. Local inference uses [llama.cpp](https://github.com/ggml-org/llama.cpp), with Qwen3.5-9B as the primary model target. Model weights are distributed separately. Application source code is not yet public.
+
+---
+
+<p align="center"><strong>YANKYZZ STUDIO</strong><br><a href="https://github.com/sasasikin21-create/YANKYZZ-AI/releases">Follow releases</a> · <a href="https://github.com/sasasikin21-create/YANKYZZ-AI/stargazers">Star</a></p>
