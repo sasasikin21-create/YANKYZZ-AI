@@ -1,23 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620">
-<rect width="1280" height="620" rx="20" fill="#f3f1eb"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#242424">
-<text x="58" y="58" font-size="16" letter-spacing="2" fill="#69675f">01 / ARCHITECTURE CONCEPT</text>
-<text x="58" y="113" font-size="43" font-weight="600" letter-spacing="-1.8">One assistant. Many capabilities.</text>
-<g stroke="#c6c3b9" stroke-width="1.5" fill="none">
-<path d="M296 319H372M692 319H770M770 207V431M770 207H833M770 319H833M770 431H833"/>
-<path d="M690 325V483H532V415" stroke-dasharray="5 6"/>
-</g>
-<rect x="58" y="260" width="238" height="118" rx="16" fill="#fff" stroke="#d8d5cc"/>
-<text x="80" y="303" font-size="15" fill="#77736a">REQUEST</text><text x="80" y="336" font-size="23" font-weight="600">Your intention</text>
-<rect x="372" y="222" width="320" height="193" rx="18" fill="#252524"/>
-<text x="399" y="260" font-size="15" fill="#c7c3b7" letter-spacing="1.5">YANKYZZ CORE</text>
-<text x="399" y="303" font-size="28" fill="#fff" font-weight="600">Understand.</text>
-<text x="399" y="337" font-size="28" fill="#fff" font-weight="600">Plan. Act.</text>
-<text x="399" y="379" font-size="16" fill="#c7c3b7">Local model + context + memory</text>
-<g fill="#fff" stroke="#d8d5cc"><rect x="833" y="165" width="389" height="84" rx="13"/><rect x="833" y="277" width="389" height="84" rx="13"/><rect x="833" y="389" width="389" height="84" rx="13"/></g>
-<g font-size="22" font-weight="600"><text x="855" y="198">Specialist agents</text><text x="855" y="310">Tools &amp; skills</text><text x="855" y="422">Verification</text></g>
-<g font-size="16" fill="#77736a"><text x="855" y="224">Delegate and coordinate</text><text x="855" y="336">Files, code and Windows actions</text><text x="855" y="448">Check results and recover</text><text x="549" y="509">Feedback loop</text></g>
-<g fill="#8d8a80"><circle cx="296" cy="319" r="4"/><circle cx="770" cy="207" r="4"/><circle cx="770" cy="319" r="4"/><circle cx="770" cy="431" r="4"/></g>
-<path d="M58 552H1222" stroke="#d1cec4"/>
-<text x="58" y="584" font-size="16" fill="#69675f">Proposed 6.3 architecture — not a runtime trace.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="t"><title id="t">YANKYZZ AI system overview</title><rect width="1280" height="440" rx="18" fill="#111214"/><g font-family="Arial, Helvetica, sans-serif"><text x="48" y="55" font-size="13" letter-spacing="3" fill="#9a9da3">SYSTEM OVERVIEW</text>
+<g fill="none" stroke="#44484e" stroke-width="1.5"><path d="M280 222H455M825 222H910V110H976M910 222H976M910 222V334H976"/></g>
+<g fill="none" stroke="#c5c8cd" stroke-width="2" stroke-dasharray="18 180"><path d="M280 222H455"><animate attributeName="stroke-dashoffset" from="198" to="0" dur="3s" repeatCount="indefinite"/></path><path d="M825 222H910V110H976M825 222H976M825 222H910V334H976"><animate attributeName="stroke-dashoffset" from="198" to="0" dur="4s" repeatCount="indefinite"/></path></g>
+<rect x="48" y="169" width="232" height="106" rx="12" fill="#1c1e21" stroke="#373a3f"/><text x="72" y="211" fill="#a5a9ae" font-size="13" letter-spacing="2">INPUT</text><text x="72" y="241" fill="#f4f4f5" font-size="24">Your task</text>
+<rect x="455" y="144" width="370" height="156" rx="14" fill="#232529" stroke="#777b80"/><text x="640" y="198" text-anchor="middle" fill="#f5f5f5" font-size="35" font-weight="700" letter-spacing="-1">YANKYZZ CORE</text><text x="640" y="236" text-anchor="middle" fill="#b3b7bd" font-size="18">Local model · Context · Memory</text><text x="640" y="267" text-anchor="middle" fill="#8f949a" font-size="14">Planning and permissions</text>
+<g fill="#1c1e21" stroke="#373a3f"><rect x="976" y="70" width="256" height="80" rx="10"/><rect x="976" y="182" width="256" height="80" rx="10"/><rect x="976" y="294" width="256" height="80" rx="10"/></g><g font-size="21" fill="#f4f4f5"><text x="996" y="118">Agents</text><text x="996" y="230">Tools</text><text x="996" y="342">Skills</text></g>
+<text x="48" y="407" fill="#a5a9ae" font-size="14">Local-first architecture</text></g></svg>
